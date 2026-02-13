@@ -1,11 +1,11 @@
 const alternatives = [
   {text:"", images:"images/cat-01.gif"},
-  {text:"Te prometo que será inolvidable", images:"images/cat-02.gif"},
-  {text:"Piénsalo de nuevo", images:"images/cat-03.gif"},
-  {text:"Vamos, atrévete a un sí", images:"images/cat-04.gif"},
-  {text:"Que el miedo no te detenga", images:"images/cat-05.gif"},
+  {text:"Amoooor?", images:"images/cat-02.gif"},
+  {text:";(", images:"images/cat-03.gif"},
+  {text:"Ya dale que si amor", images:"images/cat-04.gif"},
+  {text:"AMOOOOOOOOOR", images:"images/cat-05.gif"},
 ]
-const ohyes = {text:"Sabía que aceptarias", images:"images/cat-yes.gif"}
+const ohyes = {text:"Te amo mi purrumi", images:"images/cat-yes.gif"}
 const cat = document.querySelector('.cat')
 const text = document.querySelector('.text')
 const buttons = document.querySelectorAll('.button')
